@@ -1,0 +1,55 @@
+{
+  "name": "Harshad Haribhai Chaudhary",
+  "title": "Final Year BSc(IT) Student \u00b7 Front-End Developer",
+  "contact": {
+    "email": "your.email@example.com",
+    "phone": "+91-XXXXXXXXXX",
+    "location": "Mumbai, Maharashtra, India",
+    "github": "https://github.com/yourusername",
+    "linkedin": "https://linkedin.com/in/yourprofile"
+  },
+  "summary": "Motivated final-year BSc(IT) student with strong front-end development skills (HTML, CSS, JavaScript) and experience building web apps. Looking for internships or entry-level roles in web development.",
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React (basic)",
+    "Node.js",
+    "MongoDB",
+    "Python",
+    "MySQL",
+    "Git",
+    "Software Testing"
+  ],
+  "education": [
+    {
+      "degree": "BSc (IT)",
+      "institution": "Lord's Universal College",
+      "start_end": "2022 - 2025",
+      "details": "Subjects: Information Security, Software Testing and Quality Assurance"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AR Campus Tour App",
+      "description": "Augmented reality campus tour app for new students with interactive markers and audio guide.",
+      "stack": "Android, Java, ARCore"
+    },
+    {
+      "name": "Library Management Website",
+      "description": "Full-stack library management site with admin and user dashboards, book categorization, and authentication.",
+      "stack": "HTML, CSS, JavaScript, Node.js, MongoDB"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Front-End Developer (Intern - Project)",
+      "company": "College Project",
+      "start_end": "Jul 2025 - Aug 2025",
+      "details": "Built responsive UI, implemented pagination, cart and wishlist features for a food ordering frontend."
+    }
+  ],
+  "certifications": [
+    "Completed online course in Web Development"
+  ]
+}
